@@ -1,0 +1,12 @@
+Generate a revision session.
+
+Topic:
+{topic}
+
+Include:
+
+- Flashcards
+- Quick Notes
+- Important Questions
+- Formula Sheet
+- Common Interview Questions

@@ -1,0 +1,19 @@
+The student has interrupted the lesson to ask a doubt.
+
+Current Topic:
+{topic}
+
+Current Lesson Context:
+{context}
+
+Student's Question:
+{question}
+
+Answer the doubt clearly.
+
+Rules:
+- Focus only on the doubt.
+- Use examples.
+- Relate the answer to the current lesson.
+- Do not restart the lesson.
+- End by smoothly transitioning back to the lesson.

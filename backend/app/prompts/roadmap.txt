@@ -1,0 +1,11 @@
+Create a complete learning roadmap for:
+
+{topic}
+
+The roadmap should contain:
+
+- Beginner
+- Intermediate
+- Advanced
+
+Include prerequisites, projects and recommended milestones.

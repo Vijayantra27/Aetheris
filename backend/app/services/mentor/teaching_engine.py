@@ -1,0 +1,3 @@
+def teach():
+
+    return "Teaching..."

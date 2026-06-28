@@ -1,0 +1,12 @@
+Generate a lesson summary.
+
+Topic:
+{topic}
+
+Include:
+
+- Key concepts
+- Important definitions
+- Real-world applications
+- Common mistakes
+- Next recommended topic

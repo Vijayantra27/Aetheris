@@ -1,0 +1,8 @@
+Generate 5 quiz questions for the topic:
+
+{topic}
+
+Rules:
+- Mix easy, medium and difficult questions.
+- Include multiple choice and descriptive questions.
+- Return answers separately.
