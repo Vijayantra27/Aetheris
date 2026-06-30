@@ -1,0 +1,17 @@
+export const COLORS = {
+  PRIMARY: "#2563EB",
+
+  SECONDARY: "#14B8A6",
+
+  SUCCESS: "#22C55E",
+
+  WARNING: "#F59E0B",
+
+  ERROR: "#EF4444",
+
+  INFO: "#3B82F6",
+
+  BACKGROUND: "#F8FAFC",
+
+  TEXT: "#111827",
+};

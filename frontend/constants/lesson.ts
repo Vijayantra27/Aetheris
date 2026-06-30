@@ -1,0 +1,11 @@
+export const LESSON = {
+  DEFAULT_TOPIC: "Introduction to AI",
+
+  DEFAULT_PROGRESS: 0,
+
+  QUIZ_COUNT: 5,
+
+  SUMMARY_LENGTH: 200,
+
+  MAX_TOPIC_LENGTH: 100,
+};

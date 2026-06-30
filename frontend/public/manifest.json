@@ -1,0 +1,16 @@
+{
+  "name": "AI Mentor",
+  "short_name": "AIMentor",
+  "description": "Your Personal AI Teacher",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/logo/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
